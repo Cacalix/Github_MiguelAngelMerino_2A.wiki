@@ -1,6 +1,6 @@
 | Guitarra  |     Diseño |
 | ------------- |:-------------:|
-| Flyng V| [![alt text](https://images-na.ssl-images-amazon.com/images/I/61Ly0zE6WeL._SY550_.jpg)](https://github.com/Cacalix/Github_MiguelAngelMerino_2A/wiki/SG) 
+| Flyng V| [![alt text](https://images-na.ssl-images-amazon.com/images/I/61Ly0zE6WeL._SY550_.jpg)](https://es.wikipedia.org/wiki/Gibson_Flying_V) 
 
 *  Sacada al mercado en 1958 por Gibson
 *  Su principal característica es su diseño en forma de flecha
