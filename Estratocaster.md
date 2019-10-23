@@ -1,0 +1,1 @@
+Estratocaster guitar
